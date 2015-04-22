@@ -17,7 +17,7 @@ So have a look at a small sample template:
 
 		<tst:print var="site_content">
 
-		<p><a href="{tst:print var="link}">Visit example.com</a></p>
+		<p><a href="{tst:print var='link'}">Visit example.com</a></p>
 	</body>
 </html>
 ```
