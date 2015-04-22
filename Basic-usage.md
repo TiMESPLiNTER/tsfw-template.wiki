@@ -43,7 +43,7 @@ print $templateEngine->getResultAsHtml('file.tpl.html', array(
 ```
 
 ### The engine instance
-The next step is to instantiate the template engine itselfs. The template engine needs a cache object (we already instantiated above) and a namespace (in the example above `tst`).
+First we have to instantiate the template engine itselfs. The template engine needs a cache object (we already instantiated above) and a namespace (in the example above `tst`).
 
 That's all your template engine is ready to render templates now.
 
