@@ -35,7 +35,7 @@ In the PHP application where we like to render a template file like the one abov
 $templateEngine = new TemplateEngine('tst');
 
 // Print out the rendered template
-print $templateEngine->getResultAsHtml('file.tpl.html', array(
+print $templateEngine->renderFromFile('file.tpl.html', array(
 	'site_title' => 'Hello world',
 	'site_content' => '<p>This is just a small hello world template.</p>',
 	'link' => 'http://example.com'
