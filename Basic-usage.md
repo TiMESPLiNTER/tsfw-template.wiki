@@ -32,7 +32,7 @@ In the PHP application where we like to render a template file like the one abov
 
 ```php
 // Initiate a template engine instance
-$templateEngine = new CmsTemplateEngine('tst');
+$templateEngine = new TemplateEngine('tst');
 
 // Print out the rendered template
 print $templateEngine->getResultAsHtml('file.tpl.html', array(
